@@ -1,0 +1,3 @@
+AUTO;pio89;audi;r8;2009;gris;4098903.0;0;SEDAN
+CAMIONETA;tpo90;toyota;hilux;2026;rojo;4.9073619E7;0;PICKUP;false
+MOTO;top37;motomel;blitz;2020;negro;7.346237589E9;34;urbana;110

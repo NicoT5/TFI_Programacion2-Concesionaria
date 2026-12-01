@@ -1,0 +1,1 @@
+public enum EstadoVehiculo{NUEVO, USADO}

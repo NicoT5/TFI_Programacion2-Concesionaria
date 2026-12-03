@@ -10,8 +10,12 @@ public class Auto extends Vehiculo {
         this.carroceria = carroceria;
     }
 
-    public TipoCarroceria getCarroceria() { return carroceria; }
-    public void setCarroceria(TipoCarroceria carroceria) { this.carroceria = carroceria; }
+    public TipoCarroceria getCarroceria() { 
+        return carroceria; 
+    }
+    public void setCarroceria(TipoCarroceria carroceria) { 
+        this.carroceria = carroceria; 
+    }
 
     @Override
     public double calcularPrecioFinal() {
